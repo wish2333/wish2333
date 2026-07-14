@@ -1,9 +1,32 @@
-### Hi there 👋 I am wish.
+# 你好，我是 Milo 👋
 
-Since 2021, as a student of the School of Journalism at the Communication University of China, I have focused on combining a strong enthusiasm for social service, theoretical knowledge of communication studies, and the production practices of new media to dedicate myself to the cause of Marxism and socialism with Chinese characteristics.
+一名关注 **AI 产品、智能效率工具与人机协作** 的产品实践者。现就读于香港中文大学社会学硕士，本科毕业于中国传媒大学传播学；我从真实任务和用户流程出发，把 AI 能力设计为可控、可验证、能落地的产品工作流。
 
-During my undergraduate studies, I developed a strong interest in spatial sociology and online public opinion, which led me to conduct corresponding social investigations and scientific research. I fully practiced quantitative and qualitative research paradigms, using methods such as field surveys and in-depth interviews, machine learning and time series analysis, respectively. I possess the ability to use Python for tasks such as data visualization, text analysis, text clustering, text classification, and text summarization. Two related papers were included and presented at the 30th Annual Conference of the Center for Media Information and Communication. My undergraduate thesis, "Breaking Interaction Boundaries: A Social Simulation Study of the Diffusion of Technological Innovation in College Student Groups Using Large Models," is currently being written.
+我正在寻找 AI 产品经理、AI Agent 产品经理、效率产品经理、AI 助理等方向的实习与全职机会。
 
-In media practice, I have accumulated extensive development experience in using Python to empower new media content production and build AI applications. I am also proficient in front-end technologies such as HTML, CSS, and JavaScript, enabling me to build basic new media pages.
+## 我在做什么
 
-In my master's program, I will begin my studies in sociology.
+- 从高频、重复且容易出错的工作里寻找产品机会，完成需求拆解、方案取舍、原型/开发验证与迭代闭环。
+- 关注 AI 的真实可用性：让模型给出建议、保留人的最终控制权，并用状态反馈、异常兜底和结果校验降低不确定性。
+- 在本地优先、隐私敏感的场景中，探索本地 ASR、OCR、LLM 与 Agent 工作流的产品化落地。
+
+## 代表项目
+
+| 项目 | 产品问题与实践 |
+| --- | --- |
+| [Milo-Cut](https://github.com/wish2333/Milo-Cut) | 面向教培与企业内训视频制作的本地 AI 粗剪工具。基于约 20 位内容制作者的流程观察，将“一键自动删改”调整为“AI 标记建议—人工审核确认—按步骤执行”；试用中，人工清洗环节日处理量由约 30 条提升至约 100 条短视频。 |
+| [SherpaNote](https://github.com/wish2333/sherpanote) | 本地优先的 AI 学习资料处理工具。围绕“采集—转录—整理—管理”设计工作流，完成 7 轮迭代；一次课程录音的转录与笔记整理流程由约 4 小时缩短至约 1 小时。 |
+| [SocialSimuLLM](https://github.com/wish2333/SocialSimuLLM) | LLM 多智能体社会仿真平台。围绕可复现、可追溯、可分析的研究流程，设计配置化运行、结构化日志、检查点恢复与结果分析闭环，并用于本科优秀毕业论文验证。 |
+| [FF Intelligent Neo](https://github.com/wish2333/ff-intelligent-neo) | 将片头片尾替换、画幅转换与格式统一等重复任务抽象为图形化配置和批量执行流程，服务真实团队的视频处理工作。 |
+
+## 相关经验
+
+- 在教育科技场景参与智能客服、AI 答疑、口语练习与内容生产等 Agent 工作流设计，关注知识配置、节点编排、异常兜底与人工接管。
+- 面向保密环境参与本地 AI 模型与硬件方案选型，综合考虑能力、资源、安全与维护成本。
+- 具备用户访谈、需求分析、场景拆解、PRD、原型设计与数据分析能力；也使用 Python、TypeScript、SQL、FFmpeg 等工具快速验证想法。
+
+## 我相信
+
+好的 AI 产品不只是“接入一个模型”，而是把模型能力放进清晰的任务流：知道何时自动化、何时由人确认，以及如何在失败时仍让用户顺利完成工作。
+
+欢迎通过 GitHub Issues 或项目仓库与我交流 AI 产品、效率工具和人机协作。
