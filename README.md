@@ -1,32 +1,26 @@
-# 你好，我是 Milo 👋
+# Milo Felix
 
-一名关注 **AI 产品、智能效率工具与人机协作** 的产品实践者。现就读于香港中文大学社会学硕士，本科毕业于中国传媒大学传播学；我从真实任务和用户流程出发，把 AI 能力设计为可控、可验证、能落地的产品工作流。
+中国传媒大学传播学学士，香港中文大学社会学硕士在读。  
+我学传播学和社会学，也写软件——观察人与工具的真实摩擦，设计可控的 AI 工作流，让机器接住重复劳动，把关键取舍留给自己。
 
-我正在寻找 AI 产品经理、AI Agent 产品经理、效率产品经理、AI 助理等方向的实习与全职机会。
+完整的作品故事、交互样板、社会科学研究原文与经历脉络在个人网站：  
+**[Milo Felix · 作品与研究]([PORTFOLIO_URL]）**
 
-## 我在做什么
+这里只放可核验的源码与公开工作台。
 
-- 从高频、重复且容易出错的工作里寻找产品机会，完成需求拆解、方案取舍、原型/开发验证与迭代闭环。
-- 关注 AI 的真实可用性：让模型给出建议、保留人的最终控制权，并用状态反馈、异常兜底和结果校验降低不确定性。
-- 在本地优先、隐私敏感的场景中，探索本地 ASR、OCR、LLM 与 Agent 工作流的产品化落地。
+## 核心仓库
 
-## 代表项目
+| 仓库 | 解决什么问题 | 关键取舍 |
+| --- | --- | --- |
+| [`Milo-Cut`](https://github.com/wish2333/Milo-Cut) | 3–5 小时网课口播粗剪听音找点、反复返工 | 以字幕绑定原片与停顿做文稿式粗剪，解耦 AI 改字与时间轴裁剪 |
+| [`native-infrastructure`](https://github.com/wish2333/native-infrastructure) | 多 AI 工具规则割裂、展示仓与日常仓易错位 | 单仓运行、公私双层隔离，用白名单与自动门禁把日常规则直接开源 |
+| [`SocialSimuLLM`](https://github.com/wish2333/SocialSimuLLM) | 社会科学信息扩散实验无法在现实中重来 | 状态快照分叉、事件注入与逐轮日志回放，拆分“收到 / 查阅 / 采用”三层核对 |
+| [`ff-intelligent-mygo`](https://github.com/wish2333/ff-intelligent-mygo) | 大批量规格不一的视频批处理与失败重试 | Go + MyGo 单二进制，同时提供桌面 GUI 与面向 Agent 的无头 CLI（替代旧版 [`neo`](https://github.com/wish2333/ff-intelligent-neo)） |
+| [`sherpanote`](https://github.com/wish2333/sherpanote) | 课堂录音离线转录后难以边录边读与定位回听 | 本地优先、按 VAD 停顿切段，转录一段即可读一段 |
+| [`Milo-isLearning`](https://github.com/wish2333/Milo-isLearning) | Markdown 笔记难以转化为长期主动回忆 | 将笔记编译为阶梯练习与间隔复习模块，单独记录“蒙对”题目 |
 
-| 项目 | 产品问题与实践 |
-| --- | --- |
-| [Milo-Cut](https://github.com/wish2333/Milo-Cut) | 面向教培与企业内训视频制作的本地 AI 粗剪工具。基于约 20 位内容制作者的流程观察，将“一键自动删改”调整为“AI 标记建议—人工审核确认—按步骤执行”；试用中，人工清洗环节日处理量由约 30 条提升至约 100 条短视频。 |
-| [SherpaNote](https://github.com/wish2333/sherpanote) | 本地优先的 AI 学习资料处理工具。围绕“采集—转录—整理—管理”设计工作流，完成 7 轮迭代；一次课程录音的转录与笔记整理流程由约 4 小时缩短至约 1 小时。 |
-| [SocialSimuLLM](https://github.com/wish2333/SocialSimuLLM) | LLM 多智能体社会仿真平台。围绕可复现、可追溯、可分析的研究流程，设计配置化运行、结构化日志、检查点恢复与结果分析闭环，并用于本科优秀毕业论文验证。 |
-| [FF Intelligent Neo](https://github.com/wish2333/ff-intelligent-neo) | 将片头片尾替换、画幅转换与格式统一等重复任务抽象为图形化配置和批量执行流程，服务真实团队的视频处理工作。 |
+## 其他公开仓与归档
 
-## 相关经验
-
-- 在教育科技场景参与智能客服、AI 答疑、口语练习与内容生产等 Agent 工作流设计，关注知识配置、节点编排、异常兜底与人工接管。
-- 面向保密环境参与本地 AI 模型与硬件方案选型，综合考虑能力、资源、安全与维护成本。
-- 具备用户访谈、需求分析、场景拆解、PRD、原型设计与数据分析能力；也使用 Python、TypeScript、SQL、FFmpeg 等工具快速验证想法。
-
-## 我相信
-
-好的 AI 产品不只是“接入一个模型”，而是把模型能力放进清晰的任务流：知道何时自动化、何时由人确认，以及如何在失败时仍让用户顺利完成工作。
-
-欢迎通过 GitHub Issues 或项目仓库与我交流 AI 产品、效率工具和人机协作。
+- [`PyWebVue`](https://github.com/wish2333/PyWebVue)：基于 pywebview 的 Python + Vue 本地桌面开发框架，支撑 `Milo-Cut` 与 `sherpanote`。
+- [`VidExtConcat`](https://github.com/wish2333/VidExtConcat)（已归档）：2024 年处理网课片头片尾时的早期工具，也是开始写软件的起点。
+- [`ff-intelligent-neo`](https://github.com/wish2333/ff-intelligent-neo)（已归档）：上一代 Python + Vue 版本，保留供历史 Release 访问。
