@@ -3,7 +3,7 @@
 **社会科学研究与 AI 工具实践**
 
 中国传媒大学传播学学士，香港中文大学社会学硕士。  
-我学传播学和社会学，也写软件——观察人与工具的真实摩擦，设计可控的 AI 工作流，让机器接住重复劳动，把关键取舍留给自己。
+从传播学与社会学出发，观察人与工具的真实摩擦，设计可控的 AI 工作流，让机器接住重复劳动，把关键取舍留给自己。
 
 ## 个人网站
 
@@ -37,5 +37,5 @@
 - [`PyWebVue`](https://github.com/wish2333/PyWebVue)：基于 pywebview 的 Python + Vue 本地桌面开发框架，支撑 `Milo-Cut` 与 `sherpanote`。
 - [`dsh-superagent-wish`](https://github.com/wish2333/dsh-superagent-wish)：DeepSeek Harness 个人总控预设，Partner 按工作单元派发 Worker，Secretary 分诊文件与定时事件。
 - [`Paraformer-SDK`](https://github.com/wish2333/Paraformer-SDK)（已归档）：基于阿里云 DashScope 的语音识别 SDK，支持多格式音频转写、热词、说话人分离与 SRT 导出。
-- [`VidExtConcat`](https://github.com/wish2333/VidExtConcat)（已归档）：2024 年处理网课片头片尾时的早期工具，也是开始写软件的起点。
+- [`VidExtConcat`](https://github.com/wish2333/VidExtConcat)（已归档）：2024 年处理网课片头片尾时的早期工具，也是最早公开的仓库。
 - [`ff-intelligent-neo`](https://github.com/wish2333/ff-intelligent-neo)（已归档）：上一代 Python + Vue 实现，由 `ff-intelligent-mygo` 接替；保留供历史 Release 访问。
